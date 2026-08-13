@@ -58,20 +58,30 @@ My work spans backend development, frontend engineering, and AI-powered applicat
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GlenSikuku9&theme=github_dark" alt="GitHub Stats Summary" />
+  <img src="https://github-stats-extended-frontend-nelg.vercel.app/api?username=GlenSikuku9&theme=github_dark&bg_color=0f0c29" alt="GitHub Stats" />
   &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GlenSikuku9&theme=github_dark" alt="Most Commit Language" />
+  <img src="https://github-stats-extended-frontend-nelg.vercel.app/api/top-langs?username=GlenSikuku9&layout=donut&theme=github_dark&bg_color=0f0c29" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=GlenSikuku9&theme=github-dark-blue&background=0f0c29&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GlenSikuku9&theme=github_dark" alt="GitHub Profile Details" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=GlenSikuku9&bg_color=0f0c29&color=67e8f9&line=2c5364&point=67e8f9&area=true&hide_border=true" />
 </p>
 
+
 ---
 
 ## Connect With Me
 
 - 💼 **LinkedIn:** https://www.linkedin.com/in/glen-sikuku-0a9b922b3/
+- 📧 **Direct Contact:** Sikukuglen8@gmail.com
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f0c29&height=100&section=footer" />
