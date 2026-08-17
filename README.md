@@ -63,9 +63,9 @@ My work spans backend development, frontend engineering, and AI-powered applicat
   <img src="https://github-stats-extended-frontend-nelg.vercel.app/api/top-langs?username=GlenSikuku9&layout=donut&theme=github_dark&bg_color=0f0c29" alt="Top Languages" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://streak-stats.demolab.com/?user=GlenSikuku9&theme=github-dark-blue&background=0f0c29&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GlenSikuku9&theme=github_dark" alt="GitHub Profile Details" />
